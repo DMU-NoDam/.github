@@ -4,6 +4,13 @@
 
 ---
 
+## 발표 영상
+
+- [중간발표](https://youtu.be/2iPmm4YG6Ak)
+- [최종발표](https://youtu.be/b9Qr_e5Qtfc)
+
+---
+
 ## 프로젝트 소개
 
 <img width="213" height="76" alt="스크린샷 2026-06-16 오후 5 27 38" src="https://github.com/user-attachments/assets/2bc92b33-04ca-4876-80e6-3fe7f2a03682" />
