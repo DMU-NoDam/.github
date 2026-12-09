@@ -30,7 +30,7 @@
 - 완성된 여행 일정은 지도와 같이 확인할 수 있습니다.
 
 <img width="320" height="700" alt="스크린샷 2026-10-14 오후 8 24 12" src="https://github.com/user-attachments/assets/5456f3c5-2bec-409b-a9df-12c2bc062dda" />
-<img width="345" height="746" alt="스크린샷 2026-12-09 오후 5 08 57" src="https://github.com/user-attachments/assets/b48768aa-c334-4ed4-97b4-5cf4da140a80" />
+<img width="320" height="700" alt="스크린샷 2026-12-09 오후 5 08 57" src="https://github.com/user-attachments/assets/b48768aa-c334-4ed4-97b4-5cf4da140a80" />
 
 <img width="320" height="700" alt="스크린샷 2026-10-14 오후 8 18 44" src="https://github.com/user-attachments/assets/4e799808-1c05-47e2-97ba-8a0b4ef7e901" />
 
@@ -50,7 +50,7 @@
 
 ### 여행 도구
 - 여행지 날씨, 환율, 메모장, 준비물 체크리스트를 한 화면에서 확인할 수 있습니다.
-<img width="353" height="748" alt="스크린샷 2026-12-09 오후 5 11 01" src="https://github.com/user-attachments/assets/8e0fed66-ed3c-485b-9619-f005a2fd0ae3" />
+<img width="320" height="700" alt="스크린샷 2026-12-09 오후 5 11 01" src="https://github.com/user-attachments/assets/8e0fed66-ed3c-485b-9619-f005a2fd0ae3" />
 
 
 ### 장소 DB 파이프라인
