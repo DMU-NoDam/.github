@@ -15,8 +15,6 @@
 
 <img width="213" height="76" alt="스크린샷 2026-06-16 오후 5 27 38" src="https://github.com/user-attachments/assets/2bc92b33-04ca-4876-80e6-3fe7f2a03682" />
 
-<!-- TODO: front 캡처 화면 삽입 -->
-
 **ARUBI**는 사용자가 최소 정보만 입력하면, AI가 검증된 장소들을 바탕으로 맞춤형 여행 일정을 생성해주는 서비스입니다.
 
 - **필수 입력** : 여행 국가·도시, 인원, 여행 날짜(시작·종료)
@@ -32,6 +30,7 @@
 - 완성된 여행 일정은 지도와 같이 확인할 수 있습니다.
 
 <img width="320" height="700" alt="스크린샷 2026-10-14 오후 8 24 12" src="https://github.com/user-attachments/assets/5456f3c5-2bec-409b-a9df-12c2bc062dda" />
+<img width="345" height="746" alt="스크린샷 2026-12-09 오후 5 08 57" src="https://github.com/user-attachments/assets/b48768aa-c334-4ed4-97b4-5cf4da140a80" />
 
 <img width="320" height="700" alt="스크린샷 2026-10-14 오후 8 18 44" src="https://github.com/user-attachments/assets/4e799808-1c05-47e2-97ba-8a0b4ef7e901" />
 
@@ -48,6 +47,11 @@
 - 맘에 들지 않는 장소는 AI에게 다시 추천 받을 수 있습니다.
 - 지역·예산·계절·테마·날씨 가중치를 통해 장소를 추천합니다.
 <img width="320" height="700" alt="스크린샷 2026-10-14 오후 8 25 05" src="https://github.com/user-attachments/assets/99efa447-b621-40ad-87ff-bbadd4b9b7d0" />
+
+### 여행 도구
+- 여행지 날씨, 환율, 메모장, 준비물 체크리스트를 한 화면에서 확인할 수 있습니다.
+<img width="353" height="748" alt="스크린샷 2026-12-09 오후 5 11 01" src="https://github.com/user-attachments/assets/8e0fed66-ed3c-485b-9619-f005a2fd0ae3" />
+
 
 ### 장소 DB 파이프라인
 - AI 일정 생성에 사용되는 장소들은 모두 미리 선별된 장소들입니다.
